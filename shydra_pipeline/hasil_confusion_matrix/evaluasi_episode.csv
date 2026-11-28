@@ -1,0 +1,3 @@
+toleransi_hari,kejadian,kejadian_terdeteksi,kejadian_terlewat,POD_kejadian,episode,episode_benar,episode_palsu,precision_episode,FAR_episode,durasi_rata2_hari,kabkota_ada_episode,kabkota_ada_kejadian,total_kabkota
+0,54,41,13,0.7593,256,41,215,0.1602,0.8398,2.1367,131,53,154
+1,54,48,6,0.8889,256,49,207,0.1914,0.8086,2.1367,131,53,154

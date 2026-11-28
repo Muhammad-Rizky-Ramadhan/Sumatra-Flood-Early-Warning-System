@@ -1,0 +1,15 @@
+level;H0_jumlah;H-1_jumlah;H-2_jumlah;H0_persen;H-1_persen;H-2_persen
+0 Aman;3;7;7;5.6;13.0;13.0
+1 Waspada;10;19;22;18.5;35.2;40.7
+2 Bahaya L1;18;13;14;33.3;24.1;25.9
+3 Bahaya L2;6;5;6;11.1;9.3;11.1
+4 Bahaya L3;17;10;5;31.5;18.5;9.3
+Total;54;54;54;100.0;100.0;100.0
+;;;;;;
+ambang;lag;TP;FN;POD_persen;miss_rate_persen;
+>= Waspada;H0;51;3;94.4;5.6;
+>= Waspada;H-1;47;7;87.0;13.0;
+>= Waspada;H-2;47;7;87.0;13.0;
+>= Bahaya L1;H0;41;13;75.9;24.1;
+>= Bahaya L1;H-1;28;26;51.9;48.1;
+>= Bahaya L1;H-2;25;29;46.3;53.7;

@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sumatra"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [94.0, -6.5],
+            [106.0, -6.5],
+            [106.0, 6.5],
+            [94.0, 6.5],
+            [94.0, -6.5]
+          ]
+        ]
+      }
+    }
+  ]
+}

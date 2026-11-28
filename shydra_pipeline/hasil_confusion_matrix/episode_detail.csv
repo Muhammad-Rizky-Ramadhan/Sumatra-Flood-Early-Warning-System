@@ -1,0 +1,513 @@
+toleransi_hari,kabkota,provinsi,mulai,akhir,durasi_hari,status_maks,kejadian_di_dalam,hasil
+0,Aceh Barat,Aceh,2025-11-25,2025-11-28,4,4,1,BENAR
+0,Aceh Barat Daya,Aceh,2025-11-25,2025-11-30,6,4,0,PALSU
+0,Aceh Besar,Aceh,2025-11-25,2025-11-28,4,4,1,BENAR
+0,Aceh Jaya,Aceh,2025-11-25,2025-11-27,3,3,0,PALSU
+0,Aceh Selatan,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Aceh Selatan,Aceh,2025-11-24,2025-11-30,7,4,1,BENAR
+0,Aceh Singkil,Aceh,2025-11-16,2025-11-19,4,2,0,PALSU
+0,Aceh Singkil,Aceh,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Aceh Singkil,Aceh,2025-11-24,2025-11-27,4,3,1,BENAR
+0,Aceh Tamiang,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+0,Aceh Tengah,Aceh,2025-11-25,2025-11-30,6,4,1,BENAR
+0,Aceh Tenggara,Aceh,2025-11-24,2025-11-30,7,4,1,BENAR
+0,Aceh Timur,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Aceh Timur,Aceh,2025-11-20,2025-11-30,11,4,1,BENAR
+0,Aceh Utara,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Aceh Utara,Aceh,2025-11-20,2025-11-20,1,2,0,PALSU
+0,Aceh Utara,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+0,Agam,Sumatera Barat,2025-11-24,2025-11-24,1,2,0,PALSU
+0,Agam,Sumatera Barat,2025-11-27,2025-11-28,2,3,0,PALSU
+0,Asahan,Sumatera Utara,2025-11-24,2025-11-24,1,2,0,PALSU
+0,Asahan,Sumatera Utara,2025-11-27,2025-11-28,2,2,1,BENAR
+0,Bangka,Kepulauan Bangka Belitung,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Bangka,Kepulauan Bangka Belitung,2025-11-20,2025-11-20,1,2,0,PALSU
+0,Bangka,Kepulauan Bangka Belitung,2025-11-22,2025-11-22,1,2,0,PALSU
+0,Bangka,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Bangka Barat,Kepulauan Bangka Belitung,2025-11-20,2025-11-20,1,2,0,PALSU
+0,Bangka Barat,Kepulauan Bangka Belitung,2025-11-22,2025-11-22,1,2,0,PALSU
+0,Bangka Barat,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Bangka Barat,Kepulauan Bangka Belitung,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-28,2025-11-28,1,2,0,PALSU
+0,Bangka Tengah,Kepulauan Bangka Belitung,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Bangka Tengah,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Bangka Tengah,Kepulauan Bangka Belitung,2025-11-28,2025-11-28,1,2,0,PALSU
+0,Banyuasin,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Banyuasin,Sumatera Selatan,2025-11-20,2025-11-23,4,2,0,PALSU
+0,Banyuasin,Sumatera Selatan,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Banyuasin,Sumatera Selatan,2025-11-30,2025-11-30,1,2,0,PALSU
+0,Batanghari,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Batanghari,Jambi,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Batanghari,Jambi,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Batanghari,Jambi,2025-11-26,2025-11-26,1,2,0,PALSU
+0,Batu Bara,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Batu Bara,Sumatera Utara,2025-11-24,2025-11-29,6,4,1,BENAR
+0,Belitung,Kepulauan Bangka Belitung,2025-11-18,2025-11-20,3,2,0,PALSU
+0,Belitung Timur,Kepulauan Bangka Belitung,2025-11-18,2025-11-20,3,2,0,PALSU
+0,Bener Meriah,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+0,Bengkalis,Riau,2025-11-16,2025-11-17,2,2,0,PALSU
+0,Bengkalis,Riau,2025-11-20,2025-11-20,1,2,0,PALSU
+0,Bengkalis,Riau,2025-11-22,2025-11-22,1,2,0,PALSU
+0,Bengkalis,Riau,2025-11-26,2025-11-28,3,2,0,PALSU
+0,Bengkulu Selatan,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Bengkulu Utara,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Bengkulu Utara,Bengkulu,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Bengkulu Utara,Bengkulu,2025-11-22,2025-11-22,1,2,0,PALSU
+0,Bintan,Kepulauan Riau,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Bintan,Kepulauan Riau,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Bintan,Kepulauan Riau,2025-11-27,2025-11-28,2,2,0,PALSU
+0,Bireuen,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+0,Bungo,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Dairi,Sumatera Utara,2025-11-25,2025-11-28,4,3,0,PALSU
+0,Deli Serdang,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+0,Empat Lawang,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Gayo Lues,Aceh,2025-11-23,2025-11-30,8,4,1,BENAR
+0,Humbang Hasundutan,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Humbang Hasundutan,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+0,Indragiri Hilir,Riau,2025-11-19,2025-11-20,2,2,0,PALSU
+0,Indragiri Hilir,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Indragiri Hilir,Riau,2025-11-30,2025-11-30,1,2,0,PALSU
+0,Kampar,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Karimun,Kepulauan Riau,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Karo,Sumatera Utara,2025-11-25,2025-11-30,6,4,0,PALSU
+0,Kaur,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Kepulauan Anambas,Kepulauan Riau,2025-11-25,2025-11-29,5,4,0,PALSU
+0,Kepulauan Mentawai,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+0,Kepulauan Mentawai,Sumatera Barat,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Kepulauan Mentawai,Sumatera Barat,2025-11-21,2025-11-24,4,2,0,PALSU
+0,Kepulauan Mentawai,Sumatera Barat,2025-11-26,2025-11-29,4,4,1,BENAR
+0,Kota Banda Aceh,Aceh,2025-11-25,2025-11-28,4,3,0,PALSU
+0,Kota Batam,Kepulauan Riau,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Kota Batam,Kepulauan Riau,2025-11-27,2025-11-28,2,2,0,PALSU
+0,Kota Binjai,Sumatera Utara,2025-11-24,2025-11-30,7,4,1,BENAR
+0,Kota Bukittinggi,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Kota Dumai,Riau,2025-11-16,2025-11-17,2,2,0,PALSU
+0,Kota Dumai,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Kota Gunungsitoli,Sumatera Utara,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Kota Gunungsitoli,Sumatera Utara,2025-11-24,2025-11-25,2,2,0,PALSU
+0,Kota Jambi,Jambi,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Kota Jambi,Jambi,2025-11-30,2025-11-30,1,2,0,PALSU
+0,Kota Langsa,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+0,Kota Lhokseumawe,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+0,Kota Lubuk Linggau,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Kota Medan,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+0,Kota Padang,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+0,Kota Padang,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Kota Padang,Sumatera Barat,2025-11-23,2025-11-24,2,2,1,BENAR
+0,Kota Padang,Sumatera Barat,2025-11-27,2025-11-28,2,3,0,PALSU
+0,Kota Padang Panjang,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Kota Padang Sidempuan,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+0,Kota Pagar Alam,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Kota Palembang,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Kota Palembang,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Kota Palembang,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Kota Pangkal Pinang,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Kota Pariaman,Sumatera Barat,2025-11-23,2025-11-24,2,2,1,BENAR
+0,Kota Pariaman,Sumatera Barat,2025-11-27,2025-11-29,3,3,0,PALSU
+0,Kota Payakumbuh,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Kota Pematangsiantar,Sumatera Utara,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Kota Prabumulih,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Kota Sabang,Aceh,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Kota Sabang,Aceh,2025-11-25,2025-11-27,3,3,0,PALSU
+0,Kota Sawahlunto,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Kota Sibolga,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Kota Sibolga,Sumatera Utara,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Kota Solok,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Kota Solok,Sumatera Barat,2025-11-27,2025-11-27,1,2,1,BENAR
+0,Kota Subulussalam,Aceh,2025-11-25,2025-11-27,3,2,1,BENAR
+0,Kota Tanjung Balai,Sumatera Utara,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Kota Tebing Tinggi,Sumatera Utara,2025-11-24,2025-11-29,6,3,1,BENAR
+0,Kuantan Singingi,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Labuhanbatu,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Labuhanbatu,Sumatera Utara,2025-11-18,2025-11-19,2,2,0,PALSU
+0,Labuhanbatu,Sumatera Utara,2025-11-27,2025-11-28,2,3,0,PALSU
+0,Labuhanbatu Selatan,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Labuhanbatu Selatan,Sumatera Utara,2025-11-27,2025-11-28,2,3,0,PALSU
+0,Labuhanbatu Utara,Sumatera Utara,2025-11-17,2025-11-17,1,2,0,PALSU
+0,Labuhanbatu Utara,Sumatera Utara,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Labuhanbatu Utara,Sumatera Utara,2025-11-27,2025-11-28,2,2,0,PALSU
+0,Lahat,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Lampung Tengah,Lampung,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Lampung Tengah,Lampung,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Lampung Timur,Lampung,2025-11-16,2025-11-17,2,2,0,PALSU
+0,Lampung Utara,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Langkat,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+0,Lebong,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Lebong,Bengkulu,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Lima Puluh Kota,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Lingga,Kepulauan Riau,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Lingga,Kepulauan Riau,2025-11-20,2025-11-22,3,2,0,PALSU
+0,Lingga,Kepulauan Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Lingga,Kepulauan Riau,2025-11-30,2025-11-30,1,2,0,PALSU
+0,Mandailing Natal,Sumatera Utara,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Mandailing Natal,Sumatera Utara,2025-11-24,2025-11-27,4,2,0,PALSU
+0,Merangin,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Merangin,Jambi,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Mesuji,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Mesuji,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU
+0,Muara Enim,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Muara Enim,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Muara Enim,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Muara Enim,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Muaro Jambi,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Muaro Jambi,Jambi,2025-11-18,2025-11-21,4,2,0,PALSU
+0,Muaro Jambi,Jambi,2025-11-25,2025-11-27,3,2,0,PALSU
+0,Muaro Jambi,Jambi,2025-11-30,2025-11-30,1,2,0,PALSU
+0,Muko Muko,Bengkulu,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Musi Banyuasin,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Musi Banyuasin,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Musi Banyuasin,Sumatera Selatan,2025-11-21,2025-11-23,3,2,0,PALSU
+0,Musi Banyuasin,Sumatera Selatan,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Musi Banyuasin,Sumatera Selatan,2025-11-30,2025-11-30,1,2,0,PALSU
+0,Musi Rawas,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Musi Rawas,Sumatera Selatan,2025-11-18,2025-11-19,2,2,0,PALSU
+0,Musi Rawas,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Musi Rawas Utara,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Musi Rawas Utara,Sumatera Selatan,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Nagan Raya,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Nagan Raya,Aceh,2025-11-24,2025-11-29,6,4,1,BENAR
+0,Natuna,Kepulauan Riau,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Natuna,Kepulauan Riau,2025-11-25,2025-11-29,5,2,0,PALSU
+0,Nias,Sumatera Utara,2025-11-24,2025-11-25,2,2,1,BENAR
+0,Nias Barat,Sumatera Utara,2025-11-17,2025-11-19,3,2,0,PALSU
+0,Nias Barat,Sumatera Utara,2025-11-24,2025-11-25,2,2,1,BENAR
+0,Nias Selatan,Sumatera Utara,2025-11-16,2025-11-17,2,2,0,PALSU
+0,Nias Selatan,Sumatera Utara,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Nias Selatan,Sumatera Utara,2025-11-21,2025-11-22,2,2,0,PALSU
+0,Nias Selatan,Sumatera Utara,2025-11-24,2025-11-28,5,4,1,BENAR
+0,Nias Utara,Sumatera Utara,2025-11-16,2025-11-19,4,2,0,PALSU
+0,Nias Utara,Sumatera Utara,2025-11-21,2025-11-22,2,2,0,PALSU
+0,Nias Utara,Sumatera Utara,2025-11-24,2025-11-27,4,2,0,PALSU
+0,Ogan Ilir,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Ogan Ilir,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Ogan Ilir,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Ogan Komering Ilir,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Ogan Komering Ilir,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Ogan Komering Ilir,Sumatera Selatan,2025-11-20,2025-11-25,6,2,0,PALSU
+0,Ogan Komering Ulu,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Ogan Komering Ulu,Sumatera Selatan,2025-11-22,2025-11-23,2,2,0,PALSU
+0,Ogan Komering Ulu Selatan,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Ogan Komering Ulu Timur,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Ogan Komering Ulu Timur,Sumatera Selatan,2025-11-21,2025-11-24,4,2,0,PALSU
+0,Padang Lawas,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Padang Lawas Utara,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Padang Lawas Utara,Sumatera Utara,2025-11-25,2025-11-25,1,2,0,PALSU
+0,Padang Pariaman,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+0,Padang Pariaman,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Padang Pariaman,Sumatera Barat,2025-11-23,2025-11-24,2,2,0,PALSU
+0,Padang Pariaman,Sumatera Barat,2025-11-27,2025-11-29,3,3,0,PALSU
+0,Pakpak Bharat,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+0,Pasaman,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Pasaman Barat,Sumatera Barat,2025-11-24,2025-11-24,1,2,0,PALSU
+0,Pasaman Barat,Sumatera Barat,2025-11-26,2025-11-27,2,2,1,BENAR
+0,Penukal Abab Lematang Ilir,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Penukal Abab Lematang Ilir,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Penukal Abab Lematang Ilir,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Pesisir Selatan,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+0,Pesisir Selatan,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Pesisir Selatan,Sumatera Barat,2025-11-23,2025-11-24,2,2,1,BENAR
+0,Pesisir Selatan,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Pidie,Aceh,2025-11-25,2025-11-29,5,4,1,BENAR
+0,Pidie Jaya,Aceh,2025-11-23,2025-11-23,1,2,0,PALSU
+0,Pidie Jaya,Aceh,2025-11-25,2025-11-29,5,4,1,BENAR
+0,Rejang Lebong,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Rokan Hilir,Riau,2025-11-16,2025-11-18,3,2,0,PALSU
+0,Rokan Hilir,Riau,2025-11-27,2025-11-28,2,3,0,PALSU
+0,Sarolangun,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Sarolangun,Jambi,2025-11-19,2025-11-19,1,2,0,PALSU
+0,Seluma,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Serdang Bedagai,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Serdang Bedagai,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+0,Siak,Riau,2025-11-26,2025-11-26,1,2,0,PALSU
+0,Sijunjung,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Simalungun,Sumatera Utara,2025-11-24,2025-11-29,6,4,0,PALSU
+0,Simeulue,Aceh,2025-11-17,2025-11-19,3,2,0,PALSU
+0,Simeulue,Aceh,2025-11-21,2025-11-29,9,4,0,PALSU
+0,Solok,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Solok,Sumatera Barat,2025-11-23,2025-11-24,2,2,0,PALSU
+0,Solok,Sumatera Barat,2025-11-27,2025-11-27,1,2,1,BENAR
+0,Tanah Datar,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Tanah Datar,Sumatera Barat,2025-11-24,2025-11-24,1,2,0,PALSU
+0,Tanah Datar,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+0,Tanjung Jabung Barat,Jambi,2025-11-16,2025-11-17,2,2,0,PALSU
+0,Tanjung Jabung Barat,Jambi,2025-11-19,2025-11-20,2,2,0,PALSU
+0,Tanjung Jabung Barat,Jambi,2025-11-26,2025-11-26,1,2,0,PALSU
+0,Tanjung Jabung Timur,Jambi,2025-11-19,2025-11-20,2,2,0,PALSU
+0,Tanjung Jabung Timur,Jambi,2025-11-25,2025-11-27,3,2,0,PALSU
+0,Tanjung Jabung Timur,Jambi,2025-11-30,2025-11-30,1,2,0,PALSU
+0,Tapanuli Selatan,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Tapanuli Selatan,Sumatera Utara,2025-11-24,2025-11-25,2,2,1,BENAR
+0,Tapanuli Tengah,Sumatera Utara,2025-11-18,2025-11-19,2,2,0,PALSU
+0,Tapanuli Tengah,Sumatera Utara,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Tapanuli Tengah,Sumatera Utara,2025-11-24,2025-11-27,4,3,0,PALSU
+0,Tapanuli Utara,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Tapanuli Utara,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+0,Tebo,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Tebo,Jambi,2025-11-26,2025-11-26,1,2,0,PALSU
+0,Tulang Bawang,Lampung,2025-11-18,2025-11-18,1,2,0,PALSU
+0,Tulang Bawang,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Tulang Bawang,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU
+0,Tulang Bawang Barat,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Tulang Bawang Barat,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU
+0,Way Kanan,Lampung,2025-11-16,2025-11-16,1,2,0,PALSU
+0,Way Kanan,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+0,Way Kanan,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU
+1,Aceh Barat,Aceh,2025-11-25,2025-11-28,4,4,1,BENAR
+1,Aceh Barat Daya,Aceh,2025-11-25,2025-11-30,6,4,0,PALSU
+1,Aceh Besar,Aceh,2025-11-25,2025-11-28,4,4,1,BENAR
+1,Aceh Jaya,Aceh,2025-11-25,2025-11-27,3,3,0,PALSU
+1,Aceh Selatan,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Aceh Selatan,Aceh,2025-11-24,2025-11-30,7,4,1,BENAR
+1,Aceh Singkil,Aceh,2025-11-16,2025-11-19,4,2,0,PALSU
+1,Aceh Singkil,Aceh,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Aceh Singkil,Aceh,2025-11-24,2025-11-27,4,3,1,BENAR
+1,Aceh Tamiang,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+1,Aceh Tengah,Aceh,2025-11-25,2025-11-30,6,4,1,BENAR
+1,Aceh Tenggara,Aceh,2025-11-24,2025-11-30,7,4,1,BENAR
+1,Aceh Timur,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Aceh Timur,Aceh,2025-11-20,2025-11-30,11,4,1,BENAR
+1,Aceh Utara,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Aceh Utara,Aceh,2025-11-20,2025-11-20,1,2,0,PALSU
+1,Aceh Utara,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+1,Agam,Sumatera Barat,2025-11-24,2025-11-24,1,2,1,BENAR
+1,Agam,Sumatera Barat,2025-11-27,2025-11-28,2,3,0,PALSU
+1,Asahan,Sumatera Utara,2025-11-24,2025-11-24,1,2,0,PALSU
+1,Asahan,Sumatera Utara,2025-11-27,2025-11-28,2,2,1,BENAR
+1,Bangka,Kepulauan Bangka Belitung,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Bangka,Kepulauan Bangka Belitung,2025-11-20,2025-11-20,1,2,0,PALSU
+1,Bangka,Kepulauan Bangka Belitung,2025-11-22,2025-11-22,1,2,0,PALSU
+1,Bangka,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Bangka Barat,Kepulauan Bangka Belitung,2025-11-20,2025-11-20,1,2,0,PALSU
+1,Bangka Barat,Kepulauan Bangka Belitung,2025-11-22,2025-11-22,1,2,0,PALSU
+1,Bangka Barat,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Bangka Barat,Kepulauan Bangka Belitung,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Bangka Selatan,Kepulauan Bangka Belitung,2025-11-28,2025-11-28,1,2,0,PALSU
+1,Bangka Tengah,Kepulauan Bangka Belitung,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Bangka Tengah,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Bangka Tengah,Kepulauan Bangka Belitung,2025-11-28,2025-11-28,1,2,0,PALSU
+1,Banyuasin,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Banyuasin,Sumatera Selatan,2025-11-20,2025-11-23,4,2,0,PALSU
+1,Banyuasin,Sumatera Selatan,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Banyuasin,Sumatera Selatan,2025-11-30,2025-11-30,1,2,0,PALSU
+1,Batanghari,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Batanghari,Jambi,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Batanghari,Jambi,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Batanghari,Jambi,2025-11-26,2025-11-26,1,2,0,PALSU
+1,Batu Bara,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Batu Bara,Sumatera Utara,2025-11-24,2025-11-29,6,4,1,BENAR
+1,Belitung,Kepulauan Bangka Belitung,2025-11-18,2025-11-20,3,2,0,PALSU
+1,Belitung Timur,Kepulauan Bangka Belitung,2025-11-18,2025-11-20,3,2,0,PALSU
+1,Bener Meriah,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+1,Bengkalis,Riau,2025-11-16,2025-11-17,2,2,0,PALSU
+1,Bengkalis,Riau,2025-11-20,2025-11-20,1,2,0,PALSU
+1,Bengkalis,Riau,2025-11-22,2025-11-22,1,2,0,PALSU
+1,Bengkalis,Riau,2025-11-26,2025-11-28,3,2,0,PALSU
+1,Bengkulu Selatan,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Bengkulu Utara,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Bengkulu Utara,Bengkulu,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Bengkulu Utara,Bengkulu,2025-11-22,2025-11-22,1,2,0,PALSU
+1,Bintan,Kepulauan Riau,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Bintan,Kepulauan Riau,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Bintan,Kepulauan Riau,2025-11-27,2025-11-28,2,2,0,PALSU
+1,Bireuen,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+1,Bungo,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Dairi,Sumatera Utara,2025-11-25,2025-11-28,4,3,0,PALSU
+1,Deli Serdang,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+1,Empat Lawang,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Gayo Lues,Aceh,2025-11-23,2025-11-30,8,4,1,BENAR
+1,Humbang Hasundutan,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Humbang Hasundutan,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+1,Indragiri Hilir,Riau,2025-11-19,2025-11-20,2,2,0,PALSU
+1,Indragiri Hilir,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Indragiri Hilir,Riau,2025-11-30,2025-11-30,1,2,0,PALSU
+1,Kampar,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Karimun,Kepulauan Riau,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Karo,Sumatera Utara,2025-11-25,2025-11-30,6,4,0,PALSU
+1,Kaur,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Kepulauan Anambas,Kepulauan Riau,2025-11-25,2025-11-29,5,4,0,PALSU
+1,Kepulauan Mentawai,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+1,Kepulauan Mentawai,Sumatera Barat,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Kepulauan Mentawai,Sumatera Barat,2025-11-21,2025-11-24,4,2,0,PALSU
+1,Kepulauan Mentawai,Sumatera Barat,2025-11-26,2025-11-29,4,4,1,BENAR
+1,Kota Banda Aceh,Aceh,2025-11-25,2025-11-28,4,3,0,PALSU
+1,Kota Batam,Kepulauan Riau,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Kota Batam,Kepulauan Riau,2025-11-27,2025-11-28,2,2,0,PALSU
+1,Kota Binjai,Sumatera Utara,2025-11-24,2025-11-30,7,4,1,BENAR
+1,Kota Bukittinggi,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Kota Dumai,Riau,2025-11-16,2025-11-17,2,2,0,PALSU
+1,Kota Dumai,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Kota Gunungsitoli,Sumatera Utara,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Kota Gunungsitoli,Sumatera Utara,2025-11-24,2025-11-25,2,2,0,PALSU
+1,Kota Jambi,Jambi,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Kota Jambi,Jambi,2025-11-30,2025-11-30,1,2,0,PALSU
+1,Kota Langsa,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+1,Kota Lhokseumawe,Aceh,2025-11-22,2025-11-30,9,4,1,BENAR
+1,Kota Lubuk Linggau,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Kota Medan,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+1,Kota Padang,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+1,Kota Padang,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Kota Padang,Sumatera Barat,2025-11-23,2025-11-24,2,2,1,BENAR
+1,Kota Padang,Sumatera Barat,2025-11-27,2025-11-28,2,3,0,PALSU
+1,Kota Padang Panjang,Sumatera Barat,2025-11-27,2025-11-27,1,2,1,BENAR
+1,Kota Padang Sidempuan,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+1,Kota Pagar Alam,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Kota Palembang,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Kota Palembang,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Kota Palembang,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Kota Pangkal Pinang,Kepulauan Bangka Belitung,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Kota Pariaman,Sumatera Barat,2025-11-23,2025-11-24,2,2,1,BENAR
+1,Kota Pariaman,Sumatera Barat,2025-11-27,2025-11-29,3,3,0,PALSU
+1,Kota Payakumbuh,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Kota Pematangsiantar,Sumatera Utara,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Kota Prabumulih,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Kota Sabang,Aceh,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Kota Sabang,Aceh,2025-11-25,2025-11-27,3,3,0,PALSU
+1,Kota Sawahlunto,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Kota Sibolga,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Kota Sibolga,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+1,Kota Solok,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Kota Solok,Sumatera Barat,2025-11-27,2025-11-27,1,2,1,BENAR
+1,Kota Subulussalam,Aceh,2025-11-25,2025-11-27,3,2,1,BENAR
+1,Kota Tanjung Balai,Sumatera Utara,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Kota Tebing Tinggi,Sumatera Utara,2025-11-24,2025-11-29,6,3,1,BENAR
+1,Kuantan Singingi,Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Labuhanbatu,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Labuhanbatu,Sumatera Utara,2025-11-18,2025-11-19,2,2,0,PALSU
+1,Labuhanbatu,Sumatera Utara,2025-11-27,2025-11-28,2,3,0,PALSU
+1,Labuhanbatu Selatan,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Labuhanbatu Selatan,Sumatera Utara,2025-11-27,2025-11-28,2,3,0,PALSU
+1,Labuhanbatu Utara,Sumatera Utara,2025-11-17,2025-11-17,1,2,0,PALSU
+1,Labuhanbatu Utara,Sumatera Utara,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Labuhanbatu Utara,Sumatera Utara,2025-11-27,2025-11-28,2,2,0,PALSU
+1,Lahat,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Lampung Tengah,Lampung,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Lampung Tengah,Lampung,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Lampung Timur,Lampung,2025-11-16,2025-11-17,2,2,0,PALSU
+1,Lampung Utara,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Langkat,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+1,Lebong,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Lebong,Bengkulu,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Lima Puluh Kota,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Lingga,Kepulauan Riau,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Lingga,Kepulauan Riau,2025-11-20,2025-11-22,3,2,0,PALSU
+1,Lingga,Kepulauan Riau,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Lingga,Kepulauan Riau,2025-11-30,2025-11-30,1,2,0,PALSU
+1,Mandailing Natal,Sumatera Utara,2025-11-21,2025-11-21,1,2,1,BENAR
+1,Mandailing Natal,Sumatera Utara,2025-11-24,2025-11-27,4,2,0,PALSU
+1,Merangin,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Merangin,Jambi,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Mesuji,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Mesuji,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU
+1,Muara Enim,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Muara Enim,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Muara Enim,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Muara Enim,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Muaro Jambi,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Muaro Jambi,Jambi,2025-11-18,2025-11-21,4,2,0,PALSU
+1,Muaro Jambi,Jambi,2025-11-25,2025-11-27,3,2,0,PALSU
+1,Muaro Jambi,Jambi,2025-11-30,2025-11-30,1,2,0,PALSU
+1,Muko Muko,Bengkulu,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Musi Banyuasin,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Musi Banyuasin,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Musi Banyuasin,Sumatera Selatan,2025-11-21,2025-11-23,3,2,0,PALSU
+1,Musi Banyuasin,Sumatera Selatan,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Musi Banyuasin,Sumatera Selatan,2025-11-30,2025-11-30,1,2,0,PALSU
+1,Musi Rawas,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Musi Rawas,Sumatera Selatan,2025-11-18,2025-11-19,2,2,0,PALSU
+1,Musi Rawas,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Musi Rawas Utara,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Musi Rawas Utara,Sumatera Selatan,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Nagan Raya,Aceh,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Nagan Raya,Aceh,2025-11-24,2025-11-29,6,4,1,BENAR
+1,Natuna,Kepulauan Riau,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Natuna,Kepulauan Riau,2025-11-25,2025-11-29,5,2,0,PALSU
+1,Nias,Sumatera Utara,2025-11-24,2025-11-25,2,2,1,BENAR
+1,Nias Barat,Sumatera Utara,2025-11-17,2025-11-19,3,2,0,PALSU
+1,Nias Barat,Sumatera Utara,2025-11-24,2025-11-25,2,2,1,BENAR
+1,Nias Selatan,Sumatera Utara,2025-11-16,2025-11-17,2,2,0,PALSU
+1,Nias Selatan,Sumatera Utara,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Nias Selatan,Sumatera Utara,2025-11-21,2025-11-22,2,2,0,PALSU
+1,Nias Selatan,Sumatera Utara,2025-11-24,2025-11-28,5,4,1,BENAR
+1,Nias Utara,Sumatera Utara,2025-11-16,2025-11-19,4,2,0,PALSU
+1,Nias Utara,Sumatera Utara,2025-11-21,2025-11-22,2,2,0,PALSU
+1,Nias Utara,Sumatera Utara,2025-11-24,2025-11-27,4,2,0,PALSU
+1,Ogan Ilir,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Ogan Ilir,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Ogan Ilir,Sumatera Selatan,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Ogan Komering Ilir,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Ogan Komering Ilir,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Ogan Komering Ilir,Sumatera Selatan,2025-11-20,2025-11-25,6,2,0,PALSU
+1,Ogan Komering Ulu,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Ogan Komering Ulu,Sumatera Selatan,2025-11-22,2025-11-23,2,2,0,PALSU
+1,Ogan Komering Ulu Selatan,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Ogan Komering Ulu Timur,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Ogan Komering Ulu Timur,Sumatera Selatan,2025-11-21,2025-11-24,4,2,0,PALSU
+1,Padang Lawas,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Padang Lawas Utara,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Padang Lawas Utara,Sumatera Utara,2025-11-25,2025-11-25,1,2,0,PALSU
+1,Padang Pariaman,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+1,Padang Pariaman,Sumatera Barat,2025-11-21,2025-11-21,1,2,1,BENAR
+1,Padang Pariaman,Sumatera Barat,2025-11-23,2025-11-24,2,2,1,BENAR
+1,Padang Pariaman,Sumatera Barat,2025-11-27,2025-11-29,3,3,0,PALSU
+1,Pakpak Bharat,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+1,Pasaman,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Pasaman Barat,Sumatera Barat,2025-11-24,2025-11-24,1,2,0,PALSU
+1,Pasaman Barat,Sumatera Barat,2025-11-26,2025-11-27,2,2,1,BENAR
+1,Penukal Abab Lematang Ilir,Sumatera Selatan,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Penukal Abab Lematang Ilir,Sumatera Selatan,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Penukal Abab Lematang Ilir,Sumatera Selatan,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Pesisir Selatan,Sumatera Barat,2025-11-17,2025-11-17,1,2,0,PALSU
+1,Pesisir Selatan,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Pesisir Selatan,Sumatera Barat,2025-11-23,2025-11-24,2,2,1,BENAR
+1,Pesisir Selatan,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Pidie,Aceh,2025-11-25,2025-11-29,5,4,1,BENAR
+1,Pidie Jaya,Aceh,2025-11-23,2025-11-23,1,2,0,PALSU
+1,Pidie Jaya,Aceh,2025-11-25,2025-11-29,5,4,1,BENAR
+1,Rejang Lebong,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Rokan Hilir,Riau,2025-11-16,2025-11-18,3,2,0,PALSU
+1,Rokan Hilir,Riau,2025-11-27,2025-11-28,2,3,0,PALSU
+1,Sarolangun,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Sarolangun,Jambi,2025-11-19,2025-11-19,1,2,0,PALSU
+1,Seluma,Bengkulu,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Serdang Bedagai,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Serdang Bedagai,Sumatera Utara,2025-11-23,2025-11-30,8,4,1,BENAR
+1,Siak,Riau,2025-11-26,2025-11-26,1,2,0,PALSU
+1,Sijunjung,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Simalungun,Sumatera Utara,2025-11-24,2025-11-29,6,4,0,PALSU
+1,Simeulue,Aceh,2025-11-17,2025-11-19,3,2,0,PALSU
+1,Simeulue,Aceh,2025-11-21,2025-11-29,9,4,0,PALSU
+1,Solok,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Solok,Sumatera Barat,2025-11-23,2025-11-24,2,2,0,PALSU
+1,Solok,Sumatera Barat,2025-11-27,2025-11-27,1,2,1,BENAR
+1,Tanah Datar,Sumatera Barat,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Tanah Datar,Sumatera Barat,2025-11-24,2025-11-24,1,2,1,BENAR
+1,Tanah Datar,Sumatera Barat,2025-11-27,2025-11-27,1,2,0,PALSU
+1,Tanjung Jabung Barat,Jambi,2025-11-16,2025-11-17,2,2,0,PALSU
+1,Tanjung Jabung Barat,Jambi,2025-11-19,2025-11-20,2,2,0,PALSU
+1,Tanjung Jabung Barat,Jambi,2025-11-26,2025-11-26,1,2,0,PALSU
+1,Tanjung Jabung Timur,Jambi,2025-11-19,2025-11-20,2,2,0,PALSU
+1,Tanjung Jabung Timur,Jambi,2025-11-25,2025-11-27,3,2,0,PALSU
+1,Tanjung Jabung Timur,Jambi,2025-11-30,2025-11-30,1,2,0,PALSU
+1,Tapanuli Selatan,Sumatera Utara,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Tapanuli Selatan,Sumatera Utara,2025-11-24,2025-11-25,2,2,1,BENAR
+1,Tapanuli Tengah,Sumatera Utara,2025-11-18,2025-11-19,2,2,0,PALSU
+1,Tapanuli Tengah,Sumatera Utara,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Tapanuli Tengah,Sumatera Utara,2025-11-24,2025-11-27,4,3,1,BENAR
+1,Tapanuli Utara,Sumatera Utara,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Tapanuli Utara,Sumatera Utara,2025-11-25,2025-11-25,1,2,1,BENAR
+1,Tebo,Jambi,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Tebo,Jambi,2025-11-26,2025-11-26,1,2,0,PALSU
+1,Tulang Bawang,Lampung,2025-11-18,2025-11-18,1,2,0,PALSU
+1,Tulang Bawang,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Tulang Bawang,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU
+1,Tulang Bawang Barat,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Tulang Bawang Barat,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU
+1,Way Kanan,Lampung,2025-11-16,2025-11-16,1,2,0,PALSU
+1,Way Kanan,Lampung,2025-11-21,2025-11-21,1,2,0,PALSU
+1,Way Kanan,Lampung,2025-11-23,2025-11-24,2,2,0,PALSU

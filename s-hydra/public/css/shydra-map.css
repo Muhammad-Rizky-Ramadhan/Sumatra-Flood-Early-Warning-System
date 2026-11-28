@@ -1,0 +1,51 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#map {
+    height: 100vh;
+    width: 100%;
+}
+
+.legend {
+    background: white;
+    padding: 12px 16px;
+    line-height: 24px;
+    color: #333;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.legend i {
+    width: 16px;
+    height: 16px;
+    float: left;
+    margin-right: 8px;
+    margin-top: 3px;
+    border-radius: 3px;
+}
+
+.legend b {
+    font-size: 14px;
+}
+
+/* Style label nama provinsi (muncul permanen, mengikuti polygon terbesar tiap provinsi) */
+.province-label {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    font-weight: 600;
+    font-size: 11px;
+    color: #2c3e50;
+    text-shadow:
+        -1px -1px 0 #fff,
+        1px -1px 0 #fff,
+        -1px 1px 0 #fff,
+        1px 1px 0 #fff;
+    pointer-events: none;
+    white-space: nowrap;
+}

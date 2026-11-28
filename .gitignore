@@ -1,0 +1,107 @@
+# ==========================================
+# S-HYDRA PROJECT - ROOT
+# ==========================================
+
+# ==========================================
+# FRONTEND - LARAVEL
+# ==========================================
+
+# Dependencies
+/s-hydra/vendor/
+/s-hydra/node_modules/
+
+# Environment and credentials
+/s-hydra/.env
+/s-hydra/.env.*
+!/s-hydra/.env.example
+
+# Laravel generated files
+/s-hydra/storage/*.key
+/s-hydra/public/hot
+/s-hydra/public/build
+
+# Laravel cache
+/s-hydra/bootstrap/cache/*.php
+
+# ==========================================
+# BACKEND - PYTHON
+# ==========================================
+
+# Python virtual environment
+/shydra_pipeline/.venv/
+/shydra_pipeline/venv/
+/shydra_pipeline/env/
+
+# Python cache
+**/__pycache__/
+**/*.py[cod]
+
+# ==========================================
+# NASA IMERG RAW DATA
+# ==========================================
+
+# Main IMERG data folders
+/shydra_pipeline/data-wib/
+/shydra_pipeline/data-realtime/
+
+# Raw HDF5 files
+*.HDF5
+*.hdf5
+*.H5
+*.h5
+*.HDF
+*.hdf
+
+# ==========================================
+# FOLDERS NOT UPLOADED
+# ==========================================
+
+# Revisi folder
+/shydra_pipeline/revisi/
+
+# Empty confusion folder
+/shydra_pipeline/hasil_confusion/
+
+# ==========================================
+# CREDENTIALS
+# ==========================================
+
+# NASA Earthdata credentials
+**/.netrc
+
+# Environment files
+**/.env
+**/.env.*
+!/s-hydra/.env.example
+!/shydra_pipeline/.env.example
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+
+/shydra_pipeline/logs/
+*.log
+*.tmp
+*.temp
+
+# ==========================================
+# IDE
+# ==========================================
+
+.idea/
+.vscode/
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# FILE TERLALU BESAR (>100 MB)
+# ==========================================
+
+# Ditangani nanti (simplify geometri atau Git LFS)
+/s-hydra/public/data/sumatra_kabkota.geojson
